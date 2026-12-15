@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="850" viewBox="0 0 1200 850" role="img">
+<title>BalconyFit care planning sequence</title><desc>A renter marks Friday through Sunday away. The planner returns three uncovered days given a daily check. The renter can confirm backup care or defer the planting. The planner revalidates any changed coverage.</desc>
+<style>text { font-family: "Inter", "DejaVu Sans", sans-serif; }</style>
+<rect x="0" y="0" width="1200" height="850" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1200" height="7" rx="0" fill="#FF9900" stroke="none" stroke-width="1"/>
+<text x="54" y="66" fill="#172B42" font-size="39" font-weight="700" text-anchor="start">Replanning when the week changes</text>
+<text x="55" y="102" fill="#4B5D70" font-size="21" font-weight="400" text-anchor="start">Example sequence with synthetic availability and one assumed daily check.</text>
+<polyline points="54,126 1146,126" fill="none" stroke="#BDCBD8" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="207,188 207,744" fill="none" stroke="#BDCBD8" stroke-width="2.0" stroke-linejoin="miter" stroke-dasharray="8 6"/>
+<rect x="80" y="150" width="254" height="55" rx="7" fill="#F7FAFD" stroke="#BDCBD8" stroke-width="1.8"/>
+<text x="207" y="185" fill="#172B42" font-size="22" font-weight="700" text-anchor="middle">Renter</text>
+<polyline points="600,188 600,744" fill="none" stroke="#BDCBD8" stroke-width="2.0" stroke-linejoin="miter" stroke-dasharray="8 6"/>
+<rect x="470" y="150" width="260" height="55" rx="7" fill="#F7FAFD" stroke="#BDCBD8" stroke-width="1.8"/>
+<text x="600" y="185" fill="#172B42" font-size="22" font-weight="700" text-anchor="middle">BalconyFit interface</text>
+<polyline points="993,188 993,744" fill="none" stroke="#BDCBD8" stroke-width="2.0" stroke-linejoin="miter" stroke-dasharray="8 6"/>
+<rect x="857" y="150" width="272" height="55" rx="7" fill="#F7FAFD" stroke="#BDCBD8" stroke-width="1.8"/>
+<text x="993" y="185" fill="#172B42" font-size="22" font-weight="700" text-anchor="middle">Care planner</text>
+<polyline points="207,260 600,260" fill="none" stroke="#235A95" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="600,260 588,254 588,266" fill="#235A95"/>
+<text x="403" y="247" fill="#235A95" font-size="18" font-weight="500" text-anchor="middle">Mark Friday to Sunday away</text>
+<polyline points="600,324 993,324" fill="none" stroke="#235A95" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="993,324 981,318 981,330" fill="#235A95"/>
+<text x="796" y="311" fill="#235A95" font-size="18" font-weight="500" text-anchor="middle">Recheck the seven-day plan</text>
+<polyline points="993,388 600,388" fill="none" stroke="#53677B" stroke-width="2.8" stroke-linejoin="miter" stroke-dasharray="8 6"/>
+<polygon points="600,388 612,382 612,394" fill="#53677B"/>
+<text x="796" y="375" fill="#4B5D70" font-size="18" font-weight="500" text-anchor="middle">Return three uncovered care days</text>
+<polyline points="600,452 207,452" fill="none" stroke="#53677B" stroke-width="2.8" stroke-linejoin="miter" stroke-dasharray="8 6"/>
+<polygon points="207,452 219,446 219,458" fill="#53677B"/>
+<text x="403" y="439" fill="#4B5D70" font-size="18" font-weight="500" text-anchor="middle">Show missing dates and options</text>
+<rect x="53" y="483" width="1094" height="46" rx="6" fill="#FFF7E8" stroke="#E5BE78" stroke-width="1.0"/>
+<text x="600" y="512" fill="#754805" font-size="19" font-weight="600" text-anchor="middle">If backup is available, verify who covers each missed day. Otherwise, defer planting.</text>
+<polyline points="207,578 600,578" fill="none" stroke="#235A95" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="600,578 588,572 588,584" fill="#235A95"/>
+<text x="403" y="565" fill="#235A95" font-size="18" font-weight="500" text-anchor="middle">Confirm backup or defer</text>
+<polyline points="600,641 993,641" fill="none" stroke="#235A95" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="993,641 981,635 981,647" fill="#235A95"/>
+<text x="796" y="628" fill="#235A95" font-size="18" font-weight="500" text-anchor="middle">Validate any new coverage</text>
+<polyline points="993,705 600,705" fill="none" stroke="#53677B" stroke-width="2.8" stroke-linejoin="miter" stroke-dasharray="8 6"/>
+<polygon points="600,705 612,699 612,711" fill="#53677B"/>
+<text x="796" y="692" fill="#4B5D70" font-size="18" font-weight="500" text-anchor="middle">Return updated plan status</text>
+<text x="55" y="789" fill="#4B5D70" font-size="19.5" font-weight="400" text-anchor="start">The weekly total is 35 minutes in both schedules. The missed dates drive the result.</text>
+</svg>
