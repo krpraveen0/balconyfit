@@ -1,5 +1,3 @@
-# balconyfit
-A renter-friendly balcony garden planner that checks sunlight, space and day-by-day care before you buy plants.
 # BalconyFit
 
 BalconyFit helps a first-time renter in Hyderabad choose a small container garden that fits the usable floor space, observed sunlight, and care they can give on each day of the week.
