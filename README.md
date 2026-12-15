@@ -6,7 +6,7 @@ A 35-minute weekly budget can cover the default two-pot example or leave three d
 
 ## Run it
 
-Use Node.js 24 or later.
+Use Node.js 24. This version uses Next.js 16.5.1, React 19.3.1, and Radix Themes 3.3.0. The planner still runs in the browser.
 
 ```sh
 npm ci
@@ -38,26 +38,23 @@ Background references: [Telangana Horticulture urban crop guidance](https://hort
 
 ## Deployment
 
-The browser runs the planner and keeps the renter's inputs in the current page. AWS Amplify Gen 3 serves the static build from `dist/`. No server, database, API keys, or AI inference are required.
+The browser runs the planner and keeps the renter's inputs in the current page. AWS Amplify Gen 3 serves the static build from `out/`. No server, database, API keys, or AI inference are required.
 
 ![AWS Amplify hosting and in-browser planner architecture](balconyfit-architecture.svg)
 
 ![Care replan sequence when a renter changes availability](balconyfit-care-replan.svg)
 
-### AWS Agent Toolkit and Amplify Gen 3
+### GitHub Actions
 
-The Amplify skill was installed through AWS CLI 2.44.0 for Codex and used to configure `amplify.jsonc`, the static build, and the preview deployment path. The build and planner tests run locally. Deployment requires an authorized AWS account and a verified Basic plan. Record the actual deployment URL, build time, and measured hosting cost after deploying.
+The workflow verifies pull requests to `master` and pushes to `master` or the migration branch. It installs the lockfile, runs the planner tests, builds the Next.js static export, and checks the public output. Only the trusted `master` branch can deploy to Amplify. The deploy job uses the exact artifact produced by the verify job.
 
-```sh
-aws agent-toolkit add-skill --skill-name aws-amplify --agent codex
-aws amplifygen3 app list --region us-east-1
-aws amplifygen3 app get --app balconyfit --region us-east-1
-# For a new app, once account and plan are verified:
-aws amplifygen3 create --name balconyfit --region us-east-1
-aws amplifygen3 deploy --region us-east-1
-```
+To activate deployment for the existing Amplify Gen 3 Basic app:
 
-[Amplify Gen 3 deployment documentation](https://docs.amplify.aws/gen3/guides/ai-agents/deploy/)
+1. Create a separate AWS deployment role trusted through GitHub OIDC. Set the audience to `sts.amazonaws.com` and the subject to `repo:krpraveen0/balconyfit:environment:production`. Keep the role's permissions limited to deploying and checking releases of the existing `balconyfit` app in Sydney. The app's own execution role remains separate.
+2. In GitHub, create the `production` environment and allow deployments from the exact `master` branch. Add repository variables `AWS_ACCOUNT_ID` and `AMPLIFY_DEPLOY_ROLE_ARN`. The action uses temporary AWS credentials.
+3. Run **BalconyFit CI and Amplify deploy** manually from `master` for the first release. Verify the public site, then optionally set `AMPLIFY_AUTO_DEPLOY=true` to deploy successful pushes to `master`.
+
+[Amplify GitHub Actions guide](https://docs.aws.amazon.com/amplify/latest/userguide/build-with-amplifygen3-github-actions.html) · [GitHub OIDC with AWS](https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws)
 
 ## License
 
